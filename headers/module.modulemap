@@ -1,0 +1,5 @@
+module CaesarRust [system] {
+    header "Header.h"
+    link "librust_swift_combine"
+    export *
+}
