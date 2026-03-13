@@ -11,9 +11,9 @@ cargo build --target aarch64-apple-ios-sim --release
 ## 產生xcframework
 ```bash
 xcodebuild -create-xcframework \
-  -library target/aarch64-apple-ios/release/librust_swift_combine.a \
+  -library target/aarch64-apple-ios/release/librust_caesar.a \
   -headers headers \
-  -library target/aarch64-apple-ios-sim/release/librust_swift_combine.a \
+  -library target/aarch64-apple-ios-sim/release/librust_caesar.a \
   -headers headers \
   -output CaesarRust.xcframework
 ```

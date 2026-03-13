@@ -10,7 +10,7 @@ extern "C" {
 /// Caesar Cipher加密函式庫
 char* caesar_encrypt(const char* input, uint8_t shift);
 
-///釋放由caesar_encrypt分配的記憶體
+/// 釋放由caesar_encrypt分配的記憶體
 void caesar_free(char* ptr);
 
 #ifdef __cplusplus
